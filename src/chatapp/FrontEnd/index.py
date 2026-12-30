@@ -37,7 +37,7 @@ def error_message(error: Exception) -> str:
     return f"Error: {message}"
 
 st.title("Chat Application")
-st.caption("A simple chat demo")
+st.caption("A simple chat demo - DELL uDaan")
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
